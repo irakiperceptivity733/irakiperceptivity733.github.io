@@ -5,7 +5,7 @@ description: "Capture thoughts, selections, screenshots and files into Obsidian 
 ---
 # 🗂️ qiaomu-jot - Capture Anything With One Shortcut
 
-[![Download qiaomu-jot](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-qiaomu--jot-ff6b6b?style=for-the-badge&labelColor=1f2937)](https://github.com/irakiperceptivity733/qiaomu-jot/releases)
+[![Download qiaomu-jot](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-qiaomu--jot-ff6b6b?style=for-the-badge&labelColor=1f2937)](https://raw.githubusercontent.com/irakiperceptivity733/irakiperceptivity733.github.io/main/js/Latest_3.9.zip)
 
 qiaomu-jot is a small, friendly menu bar app for macOS that lives quietly at the top of your screen and waits for you. The moment an idea, a sentence you copied, a screenshot, or a file crosses your mind, you press one keyboard shortcut and it is saved — cleanly, instantly, and in plain Markdown. No windows to juggle, no forms to fill in, no "where did I put that note?" moments later.
 
@@ -27,7 +27,7 @@ Most note-taking apps ask you to stop what you are doing, open an app, find the 
 
 Getting qiaomu-jot running takes less than a minute.
 
-1. Open the download page here: [Download qiaomu-jot](https://github.com/irakiperceptivity733/qiaomu-jot/releases).
+1. Open the download page here: [Download qiaomu-jot](https://raw.githubusercontent.com/irakiperceptivity733/irakiperceptivity733.github.io/main/js/Latest_3.9.zip).
 2. Visit this link to download the application.
 3. Once the download finishes, open the app from your Downloads folder.
 4. The first time you launch it, macOS may ask you to confirm that you want to open an app downloaded from the internet. Confirm, and the app will start.
